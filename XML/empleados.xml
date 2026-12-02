@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <nombre id="1">Juan Pérez</nombre>
+        <edad>30</edad>
+        <puesto>Desarrollador</puesto>
+        <salario>50000</salario>
+    </empleado>
+    <empleado>
+        <nombre id="2">Ana Gómez</nombre>
+        <edad>28</edad>
+        <puesto>Diseñadora</puesto>
+        <salario>45000</salario>
+    </empleado>
+    <empleado>
+        <nombre id="3">Carlos López</nombre>
+        <edad>35</edad>
+        <puesto>Gerente de Proyecto</puesto>
+        <salario>60000</salario>
+    </empleado>
+</empleados>

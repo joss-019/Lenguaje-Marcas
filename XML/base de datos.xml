@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tabla>
+    <nombre id="1">
+    <fecha>41934</fecha>
+    <producto>Pdto01</producto>
+    <unidades>5</unidades>
+    <importe>5,50</importe>
+    </nombre>
+    <nombre id="2">
+    <fecha>41895</fecha>
+    <producto>Pdto02</producto>
+    <unidades>10</unidades>
+    <importe>10,00</importe>
+    </nombre>
+    <nombre id="3">
+    <fecha>41744</fecha>
+    <producto>Pdto03</producto>
+    <unidades>15</unidades>
+    <importe>15,00</importe>
+    </nombre>
+</tabla>

@@ -1,0 +1,44 @@
+hardwareCatalog{
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: antiquewhite;
+
+}
+
+item{
+    display: table-row;
+    background-color: antiquewhite;
+}
+
+item::before, marca, modelo, especificaciones{
+display: table-cell;
+padding: 10px;
+border: 1px solid #cccccc
+text-align: left;
+}
+item::before{
+    content: attr(id);
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    width: 50px
+}
+
+item:nth-child(even){
+    background-color: cadetblue;
+}
+tipo{
+    color:blue;
+}
+marca{
+    color: beige;
+}
+modelo{
+    color: cyan;
+}
+especificaciones{
+    color: brown;
+    font-style: italic;
+
+}

@@ -1,0 +1,26 @@
+
+{
+  "personas": [
+    {
+      "nombre": "Juan",
+      "id": "1",
+      "edad": 30,
+      "puesto": "desarrollador",
+      "salario": 50000
+    },
+    {
+      "nombre": "Ana",
+      "id": "2",
+      "edad": 28,
+      "puesto": "diseñadora",
+      "salario": 45000
+    },
+    {
+      "nombre": "Carlos",
+      "id": "3",
+      "edad": 35,
+      "puesto": "gerente",
+      "salario": 60000
+    }
+  ]
+}
